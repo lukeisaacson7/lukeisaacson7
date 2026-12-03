@@ -23,14 +23,14 @@ As a University of Arizona graduate with a degree in Psychology and minors in Co
 
 ## Featured Projects
 
-### FlowSync — Marketing Campaign Strategy
+### [FlowSync — Marketing Campaign Strategy](https://github.com/lukeisaacson7/flowsync-marketing-campaign)
 An independent marketing campaign showcasing audience segmentation, brand positioning, email marketing, campaign planning, and performance measurement.
 
-### Runnected — Running Community App
-A mobile app project designed to connect members of the running community, developed using FlutterFlow and AI-assisted tools.
-
-### Marketing Campaign Analytics
+### [Marketing Campaign Analytics](https://github.com/lukeisaacson7/marketing-campaign-analytics)
 A Google Sheets project focused on campaign organization, KPI tracking, and performance analysis.
+
+### [Runnected — Running Community App](https://github.com/lukeisaacson7/runnected)
+An AI-assisted mobile app project designed to connect members of the running community, developed using FlutterFlow and Claude.
 
 ---
 
